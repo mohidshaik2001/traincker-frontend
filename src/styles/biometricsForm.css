@@ -1,0 +1,41 @@
+.btn-grad-b {
+  background-image: linear-gradient(
+    to right,
+    #603813 0%,
+    #b29f94 51%,
+    #603813 100%
+  );
+}
+
+.btn-grad-b {
+  margin: 10px;
+  padding: 15px 45px;
+  text-align: center;
+  text-transform: uppercase;
+  transition: 0.5s;
+  background-size: 200% auto;
+  color: white;
+  box-shadow: 0 0 20px #eee;
+  border-radius: 10px;
+  display: block;
+  outline: none;
+  border: none;
+}
+
+.btn-grad-b:hover {
+  background-position: right center;
+  color: #fff;
+  text-decoration: none;
+}
+
+.fieldlabel-b {
+  @apply items-center justify-end p-2 text-xl font-sans font-bold;
+}
+
+.fieldinput-b {
+  @apply items-center justify-end p-2 text-xl font-sans font-bold;
+}
+
+.field-b {
+  @apply grid grid-cols-3 border-2 border-black  rounded-2xl p-2;
+}

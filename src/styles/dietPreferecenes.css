@@ -1,0 +1,42 @@
+.layout-container {
+  @apply grid grid-cols-4 gap-6 flex-1 min-h-0;
+}
+
+.left-container {
+  @apply col-span-3 border rounded-xl p-4 overflow-y-auto bg-white shadow-sm scrollbar-thin scrollbar-thumb-[#c1b09f];
+}
+
+.left-container-div {
+  @apply grid grid-cols-2 md:grid-cols-3 gap-4;
+}
+
+.card {
+  @apply hover:shadow-md transition-shadow clear-start bg-[#f7efd2];
+}
+.accept-btn {
+  @apply w-1/2 text-green-600 border-green-200 hover:bg-green-50;
+}
+.reject-btn {
+  @apply w-1/2 text-red-600 border-red-200 hover:bg-red-50;
+}
+.right-container {
+  @apply col-span-1 flex flex-col gap-4 overflow-auto;
+}
+.right-tb-container {
+  @apply h-150 flex-1 border rounded-xl p-4 overflow-y-auto bg-green-50/30 shadow-sm scrollbar-thin scrollbar-thumb-[#c1b09f];
+}
+
+.accepted-list {
+  @apply text-sm flex justify-between items-center bg-white p-2 rounded shadow-sm border border-green-200;
+}
+.accepted-list-btg {
+  @apply text-slate-400 hover:text-red-500 font-bold;
+}
+
+.rejected-list {
+  @apply text-sm flex justify-between items-center bg-white p-2 rounded shadow-sm border border-red-200;
+}
+
+.rejected-list-btg {
+  @apply text-slate-400 hover:text-green-500 font-bold;
+}
